@@ -154,7 +154,7 @@ npx prettier --check src
 npx next build
 ```
 
-There is no PR CI here: run these yourself. For UI changes, tophat `/pos` and `/seeker` with Vantage.
+`.github/workflows/pr.yml` (APL-653) runs `npm ci`, `npm run lint`, `npx tsc --noEmit` and `npm run build` on every PR to `main`. A merge to `main` deploys at once, so wait for it to pass. It does not run Prettier, so still check formatting yourself. For UI changes, tophat `/pos` and `/seeker` with Vantage.
 
 ## 11. Keeping this file updated
 
